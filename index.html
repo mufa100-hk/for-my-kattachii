@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>For My Kattachii — Nabeeha ✨</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="ambient-bg" id="ambientBg">
+        <div class="orb blue"></div>
+        <div class="orb gold"></div>
+    </div>
+
+    <main class="app-shell">
+        <div class="top-badge">✦ Royal Blue &amp; Gold Edition • For Nabeeha ✦</div>
+
+        <div class="stage-wrap">
+            <!-- ACT 1: 4 EMOTIONAL "MISS YOU" LAYERS -->
+            <section class="screen active visible" id="screenLayers">
+                <div class="card">
+                    <div class="layer-top-bar">
+                        <div class="layer-dots" id="layerDots">
+                            <span class="layer-dot active"></span>
+                            <span class="layer-dot"></span>
+                            <span class="layer-dot"></span>
+                            <span class="layer-dot"></span>
+                        </div>
+                        <div class="swipe-hint">← Swipe left or right to slide →</div>
+                    </div>
+
+                    <div class="layer-content" id="layerContent"></div>
+
+                    <div class="btn-row">
+                        <button class="btn btn-secondary" id="prevLayerBtn" type="button" style="display:none;">←
+                            Back</button>
+                        <button class="btn btn-primary" id="nextLayerBtn" type="button">Next Layer →</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ACT 2: 7-QUESTION QUIZ UNLOCKING N-A-B-E-E-H-A -->
+            <section class="screen" id="screenQuiz">
+                <div class="card">
+                    <div>
+                        <div class="quiz-header">
+                            <span id="qCounter">Question 1 of 7</span>
+                            <span id="lettersEarnedCount">Letters Unlocked: 0 / 7</span>
+                        </div>
+
+                        <div class="progress-track">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+
+                        <div class="letters-tray" id="lettersTray" aria-label="Unlocked letters of Nabeeha"></div>
+
+                        <div class="question-box">
+                            <div class="q-tag" id="qLetterHint">Unlocks Letter #1</div>
+                            <div class="q-text" id="qText"></div>
+                        </div>
+
+                        <div class="options-grid" id="optionsGrid"></div>
+                    </div>
+
+                    <div class="bonk-arena">
+                        <div class="kitten-bonk-stage" id="kittenBonkStage" aria-hidden="true">
+                            <span class="kitten-emoji" id="kittenEmoji">🐱</span>
+                            <span class="hammer-emoji" id="hammerEmoji">🔨</span>
+                        </div>
+                        <div class="feedback-msg" id="feedbackMsg"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ACT 3: ANIMATED NATURE SCENE + CROWNED NAME + DOWNLOAD -->
+            <section class="screen" id="screenFinale">
+                <div class="card finale-card">
+                    <div class="finale-heading">
+                        <h2>I Love You, Nabeeha 👑💙</h2>
+                        <p>Every woodland friend brought a letter home, and an angel crowned your name.</p>
+                    </div>
+
+                    <div class="canvas-frame">
+                        <canvas id="sceneCanvas" width="1200" height="750"></canvas>
+                    </div>
+
+                    <div class="scene-controls">
+                        <button class="btn btn-primary" id="downloadBtn" type="button">📥 Download Picture &amp; Send to
+                            Me</button>
+                        <button class="btn btn-secondary" id="replayAnimBtn" type="button">↻ Replay Arrival</button>
+                        <button class="btn btn-secondary" id="restartAllBtn" type="button">Start Over</button>
+                    </div>
+                    <p class="helper-note">Tap <strong>Download Picture &amp; Send to Me</strong> to save the image to
+                        your device and send it to me!</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="nature-scene.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
